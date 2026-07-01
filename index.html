@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serene Spa | سيرين سبا</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Tajawal:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      :root {
+        --obsidian: #0A0A0F;
+        --obsidian-mid: #12121A;
+        --obsidian-light: #1C1C28;
+        --gold: #C9A96E;
+        --gold-light: #E8C98A;
+        --gold-pale: #F0DEB4;
+        --pearl: #F5F0E8;
+        --rose: #D4A5A5;
+        --sage: #8BA888;
+        --text-primary: #F5F0E8;
+        --text-secondary: #A09880;
+        --font-display: 'Playfair Display', serif;
+        --font-arabic: 'Tajawal', sans-serif;
+        --font-body: 'Inter', sans-serif;
+      }
+      html { scroll-behavior: smooth; }
+      body { background: var(--obsidian); color: var(--text-primary); font-family: var(--font-arabic); overflow-x: hidden; }
+      body.ltr { font-family: var(--font-body); }
+      #root { min-height: 100vh; }
+      ::selection { background: var(--gold); color: var(--obsidian); }
+      ::-webkit-scrollbar { width: 4px; }
+      ::-webkit-scrollbar-track { background: var(--obsidian); }
+      ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+      @keyframes fadeInUp { from { opacity:0; transform:translateY(40px); } to { opacity:1; transform:translateY(0); } }
+      @keyframes fadeInLeft { from { opacity:0; transform:translateX(-40px); } to { opacity:1; transform:translateX(0); } }
+      @keyframes fadeInRight { from { opacity:0; transform:translateX(40px); } to { opacity:1; transform:translateX(0); } }
+      @keyframes shimmer { 0%,100%{opacity:.6} 50%{opacity:1} }
+      @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+      @keyframes rotateGold { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+      @keyframes pulse-gold { 0%,100%{box-shadow:0 0 0 0 rgba(201,169,110,.4)} 50%{box-shadow:0 0 0 20px rgba(201,169,110,0)} }
+      @keyframes steam { 0%{transform:translateY(0) scaleX(1);opacity:.6} 100%{transform:translateY(-80px) scaleX(1.5);opacity:0} }
+      @keyframes drawLine { from{stroke-dashoffset:1000} to{stroke-dashoffset:0} }
+      @keyframes particleDrift {
+        0%{transform:translate(0,0) rotate(0deg);opacity:0}
+        10%{opacity:.8}
+        90%{opacity:.4}
+        100%{transform:translate(var(--dx),var(--dy)) rotate(360deg);opacity:0}
+      }
+      @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+      @keyframes scaleIn { from{transform:scale(.8);opacity:0} to{transform:scale(1);opacity:1} }
+      @keyframes slideDown { from{transform:translateY(-100%);opacity:0} to{transform:translateY(0);opacity:1} }
+      @keyframes glow { 0%,100%{text-shadow:0 0 20px rgba(201,169,110,.3)} 50%{text-shadow:0 0 60px rgba(201,169,110,.8), 0 0 100px rgba(201,169,110,.4)} }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
